@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import SEO from './SEO'
 import '../styles/Company.css'
 import '../styles/Insights.css'
+import '../styles/CompanyTypography.css'
 
 const Arrow=()=> <span aria-hidden="true">→</span>
 const Button=({to,children,light=false}:{to:string;children:React.ReactNode;light?:boolean})=><Link className={`company-button${light?' light':''}`} to={to}>{children} <Arrow/></Link>

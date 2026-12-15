@@ -46,8 +46,8 @@
 .logo-text {
   color: #ffffff;
   font-weight: 700;
-  font-family: 'IBM Plex Serif', Georgia, serif;
-  letter-spacing: 0.01em;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  letter-spacing: -0.02em;
 }
 
 .logo-icon {

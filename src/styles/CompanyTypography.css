@@ -1,0 +1,42 @@
+.company-page {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  letter-spacing: -0.006em;
+}
+
+.company-page h1,
+.company-page h2,
+.company-page h3,
+.company-page h4 {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.company-page h1 {
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.company-page h2 {
+  font-weight: 650;
+  text-wrap: balance;
+}
+
+.company-page p,
+.company-page li,
+.company-page label,
+.company-page input,
+.company-page select,
+.company-page textarea,
+.company-page button,
+.company-page a {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.company-lede {
+  letter-spacing: -0.018em;
+}
+
+.company-kicker {
+  letter-spacing: 0.12em;
+}
