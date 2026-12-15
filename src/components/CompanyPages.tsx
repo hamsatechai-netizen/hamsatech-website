@@ -343,6 +343,14 @@ export function AIGovernancePage() {
             Her approach joins rigorous governance with the realities of teams,
             systems and change.
           </p>
+          <a
+            className="company-button"
+            href="https://anita-portfolio.hamsatech.ai/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View Anita’s portfolio <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
       <section className="company-section pale">

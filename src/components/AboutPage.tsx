@@ -16,6 +16,7 @@ function AboutPage() {
         <h2>Anita Ayyagari</h2>
         <p>Anita is an enterprise data and AI governance leader with 17 years of experience, including work at Salesforce and Informatica. Her responsible-AI PhD research explores how AI can be governed with both rigour and humanity.</p>
         <p>She founded HamsaTech to close two connected gaps: helping people participate confidently in the AI era, and helping organisations use AI responsibly.</p>
+        <a className="company-button" href="https://anita-portfolio.hamsatech.ai/" target="_blank" rel="noreferrer">View Anita’s portfolio <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section className="company-section pale">
