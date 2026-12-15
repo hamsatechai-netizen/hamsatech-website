@@ -5,9 +5,8 @@ function AppSplash() {
     <div className="app-splash" role="status" aria-live="polite" aria-label="Loading application">
       <img
         className="app-splash-logo"
-        src="/logo-mark-white-384.png"
-        srcSet="/logo-mark-white-256.png 1x, /logo-mark-white-384.png 2x"
-        alt="HamsaTech"
+        src="/logo.png"
+        alt="HamsaTech — AI with Empathy"
         width={140}
         height={140}
         decoding="async"

@@ -35,7 +35,7 @@ function App() {
       const img = new Image()
       img.onload = () => resolve()
       img.onerror = () => resolve()
-      img.src = '/logo-mark-white-384.png'
+      img.src = '/logo.png'
     })
 
     const homeChunkReady = import('./components/HomePage')
