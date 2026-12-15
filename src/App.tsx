@@ -7,6 +7,7 @@ import ScrollNavigator from './components/ScrollNavigator'
 import Footer from './components/Footer'
 import PageLoader from './components/PageLoader'
 import SaarthiBot from './components/SaarthiBot'
+import { AIGovernancePage, AILabsPage, ArticlePage, AstraPage, CompanyHomePage, ContactPage, InsightsPage, ProductsPage } from './components/CompanyPages'
 
 const HomePage = lazy(() => import('./components/HomePage'))
 const AboutPage = lazy(() => import('./components/AboutPage'))
@@ -73,8 +74,18 @@ function App() {
       <main className="app-main">
         <Suspense fallback={<PageLoader />}>
           <Routes>
-            <Route path="/" element={<HomePage />} />
+            <Route path="/" element={<CompanyHomePage />} />
             <Route path="/home" element={<Navigate to="/" replace />} />
+            <Route path="/ai-labs" element={<AILabsPage />} />
+            <Route path="/ai-governance" element={<AIGovernancePage />} />
+            <Route path="/astra" element={<AstraPage />} />
+            <Route path="/products" element={<ProductsPage />} />
+            <Route path="/insights" element={<InsightsPage />} />
+            <Route path="/insights/:slug" element={<ArticlePage />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/labs" element={<Navigate to="/ai-labs" replace />} />
+            <Route path="/governance" element={<Navigate to="/ai-governance" replace />} />
+            <Route path="/astra/overview" element={<HomePage />} />
             <Route path="/platform" element={<PlatformPage />} />
             <Route path="/usecases" element={<UseCasesPage />} />
             <Route path="/howitworks" element={<HowItWorksPage />} />

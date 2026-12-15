@@ -30,6 +30,8 @@
   text-decoration: none;
   flex: 0 0 auto;
 }
+.nav-logo > span:last-child { display: flex; flex-direction: column; }
+.nav-logo small { color: var(--brand-gold); font-size: .58rem; letter-spacing: .18em; margin-top: .3rem; }
 
 .nav-logo:hover {
   opacity: 0.8;
@@ -72,7 +74,7 @@
 .nav-menu {
   display: flex;
   list-style: none;
-  gap: 2.5rem;
+  gap: clamp(0.9rem, 1.7vw, 1.8rem);
   flex: 1 1 auto;
   justify-content: center;
   align-items: center;
@@ -84,7 +86,7 @@
   font-weight: 500;
   transition: all 0.3s ease;
   position: relative;
-  font-size: 0.98rem;
+  font-size: 0.9rem;
   letter-spacing: 0.04em;
 }
 

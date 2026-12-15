@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hamsatech.ai/sitemap.xml
